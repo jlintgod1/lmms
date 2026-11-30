@@ -100,6 +100,7 @@ NotePlayHandle::NotePlayHandle( InstrumentTrack* instrumentTrack,
 		parent->setUsesBuffer( false );
 	}
 
+	updateHumanization();
 	updateFrequency();
 
 	setFrames( _frames );

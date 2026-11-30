@@ -790,7 +790,6 @@ bool InstrumentTrack::play( const TimePos & _start, const f_cnt_t _frames,
 				// properly perform the note detuning
 				notePlayHandle->setSongGlobalParentOffset( c->startPosition() + c->startTimeOffset());
 			}
-			notePlayHandle->updateHumanization();
 
 			Engine::audioEngine()->addPlayHandle( notePlayHandle );
 			played_a_note = true;
